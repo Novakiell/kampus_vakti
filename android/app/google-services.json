@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "39806057312",
+    "project_id": "kampusvakti",
+    "storage_bucket": "kampusvakti.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:39806057312:android:c087f4f9afa180cc453c05",
+        "android_client_info": {
+          "package_name": "com.example.kampus_vakti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB-r3u8WrUN-5rD6XsgrkqEo_O6P-C_q4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
